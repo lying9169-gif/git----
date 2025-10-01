@@ -1,5 +1,5 @@
 :root {
-  --bg: #0f172a;
+  --bg: hsl(98, 49%, 18%);
   --panel: #111827;
   --text: #e5e7eb;
   --muted: #94a3b8;
@@ -57,7 +57,7 @@ button {
   padding: 10px 14px;
   border: 1px solid var(--primary);
   background: var(--primary);
-  color: white;
+  color: darkgoldenrod;
   border-radius: 10px;
   cursor: pointer;
 }
